@@ -238,9 +238,9 @@ cursor_saturationB = "255"
 
 You can use this [HLS picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations to accurately convert the HSL values to be compatible with your theme:
 
-``H × (256 ÷ 360)`` | *Converts 360º hue to 256 units.*
-``L × (256 ÷ 100)`` | *Converts luminosity percentage to 256 units.*
-``S × (256 ÷ 100)`` | *Converts saturation percentage to 256 units.*
+``H × (256 ÷ 360)`` | *Converts 360º hue to 256 units.*  
+``L × (256 ÷ 100)`` | *Converts luminosity percentage to 256 units.*  
+``S × (256 ÷ 100)`` | *Converts saturation percentage to 256 units.*  
 
 > **A** and **B** are used to animate the color, if you set both to the same value the color will be static.
 
