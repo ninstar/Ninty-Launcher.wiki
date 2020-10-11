@@ -14,7 +14,7 @@
 
 # User Guide
 
-*This session is made to be consulted by any user.*
+*This section is made to be consulted by any user.*
 
 ## Basics
 
