@@ -265,8 +265,8 @@ In order to compile you will need:
 
 You can redirect where Ninty searches for predefined thumbnails by creating a new file named ``redirect.cfg`` in the same directory as the layncher with the following content:
 ```ini
-	[REDIRECT]
-	appdb = "X"
+[REDIRECT]
+appdb = "X"
 ```
 
 > **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/MarioSilvaGH/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
