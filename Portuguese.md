@@ -222,7 +222,7 @@ cursor_saturationB = "255"
 |-|-
 |``Qualquer valor``|Quanto tempo leva para a animação avançar um quadro (em quadros).
 
-**huecolor** = ...
+**huecolor** = ...  
 **cursor_hue** = ...  
 |Estado|Resultado
 |-|-
@@ -232,7 +232,7 @@ cursor_saturationB = "255"
 
 > Se definido como ``0``, ele usará a cor padrão do Ninty.
 
- **cursor_luminosity_A/B** = ...
+ **cursor_luminosity_A/B** = ...  
  **cursor_saturation_A/B** =...
 |Estado|Resultado
 |-|-
@@ -240,8 +240,8 @@ cursor_saturationB = "255"
 
 Você pode usar este [seletor HLS](https://hslpicker.com/) para obter os componentes que deseja, você pode realizar os seguintes cálculos para converter com precisão os valores HSL para serem compatíveis com o seu tema:
 
-``H × (256 ÷ 360)`` | *Converte matiz de 360º em 256 unidades.*
-``L × (256 ÷ 100)`` | *Converte a porcentagem de luminosidade em 256 unidades.*
+``H × (256 ÷ 360)`` | *Converte matiz de 360º em 256 unidades.*  
+``L × (256 ÷ 100)`` | *Converte a porcentagem de luminosidade em 256 unidades.*   
 ``S × (256 ÷ 100)`` | *Converte a porcentagem de saturação  em 256 unidades.*
 
 > **A** e **B** são usados para animar a cor, se você definir ambos com o mesmo valor, a cor será estática.
