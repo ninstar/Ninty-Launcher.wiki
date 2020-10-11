@@ -5,7 +5,7 @@
 1. [User Guide](#user-guide)  
 1.1 [Basics](#basics)  
 1.2 [Troubleshooting](#troubleshooting)  
-2. [Wallpapers Guide](#wallpapers-guide)  
+2. [Customization Guide](#customization-guide)  
 2.1 [First Steps](#first-steps)  
 2.2 [Reference](#reference)  
 3. [Developer Guide](#developer-guide)  
@@ -114,7 +114,7 @@ The following steps can avoid/solve common problems regarding to the overall fun
 • **Rich presence is not working with some games.**
 > If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not change the status.
 
-## Wallpapers Guide
+## Customization Guide
 
 ## First Steps
 
