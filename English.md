@@ -70,7 +70,7 @@ Each user on your computer has its own profile on Ninty, if you plan to change a
 2. Select **profile folder** 📁.
 3. A directory will be opened in your file explorer, here you can copy all your files to a safe place or pack them into a ``.zip`` file.
 
-> **Note:** This will not back up the executables of your applications/games, only the library preferences, records and personal settings.
+> **Note:** This will not back up the executables of your applications/games, only the library preferences, time records and personal settings.
 
 ### Eletronic Guide
 
@@ -111,8 +111,8 @@ The following steps can avoid/solve common problems regarding to the overall fun
 • **Forwarder embeds are not working.**
 > If the application you are using as a forwarder needs a special parameter to execute embeded files, it will not work with Ninty. But if the application does not need a special parameter, the problem may be related to permissions, See the [General solutions](#general-solutions) section.
 
-• **Rich presence is not working for certain games.**
-> If the game you launched has its own rich presence, it will always override the default one.
+• **Rich presence is not working with some games.**
+> If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not change the status.
 
 ## Wallpapers Guide
 
@@ -166,14 +166,14 @@ cursor_saturationB = "255"
 **theme** = ...
 |State|Result
 |-|-|
-|``0``|Set the interface to **light**.
-|``1``|Set the interface to **dark**.
+|``0``|Sets the interface to **light** theme.
+|``1``|Sets the interface to **dark** theme.
 
 **opaquebuttons** = ...
 |State|Result
 |-|-|
-|``0``|Make all icons **translucent**.
-|``1``|Make all icons **opaque**.
+|``0``|Makes all icons **translucent**.
+|``1``|Makes all icons **opaque**.
 
 **tiled** = ...
 |State|Result
@@ -185,7 +185,7 @@ cursor_saturationB = "255"
 |State|Result
 |-|-|
 |``0``|The wallpaper is kept in the original proportion.
-|``1``|Stretches the wallpaper to the size of the display.
+|``1``|Stretches the wallpaper to the size of the window.
 > If used, it override the **tiled** parameter.
 
 **smooth** = ...
@@ -193,13 +193,13 @@ cursor_saturationB = "255"
 |-|-|
 |``0``|No anti-aliasing.
 |``1``|Automatic anti-aliasing, the wallpaper will appear smoother when resized.
-> Ninty will automatically determine the level of anti-aliasing by referencing the resolution of your display.
+> Ninty will automatically determine the level of anti-aliasing based on your screen resolution.
 
 **horizontal_offset** = ...  
 **vertical_offset** = ...
 |State|Result
 |-|-|
-|``Any value``|Initial position of the wallpaper relative to the window (in pixels)
+|``Any value``|Initial position of the wallpaper relative to the window (in pixels).
 > You can use negative values as well.
 
 
@@ -207,7 +207,7 @@ cursor_saturationB = "255"
 **vertical_scroll** = ...
 |State|Result
 |-|-|
-|``Any value``|Scrolling speed of the wallpaper (in pixels)
+|``Any value``|Scrolling speed of the wallpaper (in pixels).
 > Negative values will make it scroll to the opposite direction. You can also use decimals.
 
 **animframes** = ...  
@@ -218,13 +218,13 @@ cursor_saturationB = "255"
 **animspeed** = ...  
 |State|Result
 |-|-
-|``Any value``|How long take for the animation to advance one frame (in frames)
+|``Any value``|How long take for the animation to advance one frame (in frames).
 
 **huecolor** = ...
 **cursor_hue** = ...  
 |State|Result
 |-|-
-|``1`` ~ ``255``|Set the base color of the interface (huecolor) and/or cursor (cursor_hue). See the image bellow:
+|``1`` ~ ``255``|Sets the base hue of the interface (huecolor) and/or cursor (cursor_hue). See the image bellow:
 
 ![HUE Example](https://i.imgur.com/jJDaC6l.png)
 
@@ -268,5 +268,4 @@ You can redirect where Ninty searches for predefined thumbnails by creating a ne
 [REDIRECT]
 appdb = "X"
 ```
-
 > **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/MarioSilvaGH/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
