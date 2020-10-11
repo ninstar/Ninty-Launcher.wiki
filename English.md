@@ -220,7 +220,7 @@ cursor_saturationB = "255"
 |-|-
 |``Any value``|How long take for the animation to advance one frame (in frames).
 
-**huecolor** = ...
+**huecolor** = ...  
 **cursor_hue** = ...  
 |State|Result
 |-|-
@@ -230,7 +230,7 @@ cursor_saturationB = "255"
 
 > If set to ``0``, it will use Ninty's default color.
 
- **cursor_luminosity_A/B** = ...
+ **cursor_luminosity_A/B** = ...  
  **cursor_saturation_A/B** =...
  |State|Result
 |-|-
@@ -240,7 +240,7 @@ You can use this [HLS picker](https://hslpicker.com/) to get the components you 
 
 ``H × (256 ÷ 360)`` | *Converts 360º hue to 256 units.*  
 ``L × (256 ÷ 100)`` | *Converts luminosity percentage to 256 units.*  
-``S × (256 ÷ 100)`` | *Converts saturation percentage to 256 units.*  
+``S × (256 ÷ 100)`` | *Converts saturation percentage to 256 units.*
 
 > **A** and **B** are used to animate the color, if you set both to the same value the color will be static.
 
