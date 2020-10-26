@@ -268,4 +268,4 @@ Você pode redirecionar para onde o Ninty busca por miniaturas predefinidas, cri
 [REDIRECT]
 appdb = "X"
 ```
-> **X** é para onde vai o URL do seu arquivo de banco de dados. Você pode encontrar o padrão [aqui](https://github.com/MarioSilvaGH/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
+> **X** é para onde vai o URL do seu arquivo de banco de dados. Você pode encontrar o padrão [aqui](https://github.com/ninstar/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
