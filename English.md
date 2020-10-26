@@ -268,4 +268,4 @@ You can redirect where Ninty searches for predefined thumbnails by creating a ne
 [REDIRECT]
 appdb = "X"
 ```
-> **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/MarioSilvaGH/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
+> **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/ninstar/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
