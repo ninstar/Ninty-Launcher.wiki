@@ -4,11 +4,11 @@
 
 Select which language you want to read the manual:
 
-- [**English**](https://github.com/MarioSilvaGH/Ninty-Launcher/wiki/English)  
-- [**Português**](https://github.com/MarioSilvaGH/Ninty-Launcher/wiki/Portuguese)
+- [**English**](https://github.com/ninstar/Ninty-Launcher/wiki/English)  
+- [**Português**](https://github.com/ninstar/Ninty-Launcher/wiki/Portuguese)
 
 ## Translation Credits
 
-- Mario Silva (Nin★) - ``English, Portuguese``
+- Nin★ - ``English, Portuguese``
 
 🤍 Translations into other languages are welcome.
