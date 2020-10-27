@@ -254,18 +254,18 @@ Você pode usar este [seletor HLS](https://hslpicker.com/) para obter os compone
 
 Para compilar você precisará de:
 
- - *GameMaker: Studio - v1.4.9999*
+- *GameMaker Studio 2 - Runtime v23.1.1.212*.
 	1. Baixe o repositório.
-	2. Abra ``/Project/Ninty_Launcher.project.gmx`` como um projeto.
-	5. Vá para **File** > **Create Executable**.
+	2. Abra ``/Project/Ninty_Launcher.yyp`` como um projeto.
+	3. Vá para **Build** > **Create Executable**.
 
 ## Overrides
 
 ### Redirecionamento da base de dados
 
-Você pode redirecionar para onde o Ninty busca por miniaturas predefinidas, criando um novo arquivo chamado ``redirect.cfg`` no mesmo diretório que o layncher com o seguinte conteúdo:
+Você pode redirecionar para onde o Ninty busca por miniaturas predefinidas, criando um novo arquivo chamado ``NETWORK.cfg`` no mesmo diretório que o layncher com o seguinte conteúdo:
 ```ini
 [REDIRECT]
 appdb = "X"
 ```
-> **X** é para onde vai o URL do seu arquivo de banco de dados. Você pode encontrar o padrão [aqui](https://github.com/ninstar/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
+> **X** é para onde vai o URL do seu arquivo de banco de dados. Você pode encontrar o padrão [aqui](https://github.com/ninstar/NL-TitleDB/blob/main/database.ini).
