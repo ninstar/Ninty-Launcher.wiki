@@ -4,7 +4,7 @@
 
 1. [Guia do Usuário](#user-do-usuário)  
 1.1 [Básico](#básico)  
-1.2 [Solução de Problemas](#solução-deproblemas)  
+1.2 [Solução de Problemas](#solução-de-problemas)  
 2. [Guia de Customização](#guia-de-customização)  
 2.1 [Primeiros Passos](#primeiros-passos)  
 2.2 [Referência](#referência)  
