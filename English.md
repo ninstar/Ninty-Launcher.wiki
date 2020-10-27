@@ -86,7 +86,7 @@ Each user on your computer has its own profile on Ninty, if you plan to change a
 
 ### General solutions
 
-The following steps can avoid/solve common problems regarding to the overall functionality of the launcher:
+The following steps can avoid/solve common problems regarding the overall functionality of the launcher:
 
 + Go to the ``.zip`` file you downloaded containing the launcher, right-click on it and go to ``Properties``, check the ``Unblock`` box and click on the **apply** button, extract the launcher again and then, if possible, run it as **administrator**. This can solve problems regarding permissions.
 
@@ -252,10 +252,10 @@ You can use this [HLS picker](https://hslpicker.com/) to get the components you 
 
 In order to compile you will need:
 
- - *GameMaker: Studio - v1.4.9999*
+- *GameMaker Studio 2 - Runtime v23.1.1.212*.
 	1. Download the repository.
-	2. Open ``/Project/Ninty_Launcher.project.gmx`` as a project.
-	5. Go into **File** > **Create Executable**.
+	2. Open ``/Project/Ninty_Launcher.yyp`` as a project.
+	3. Go into **Build** > **Create Executable**.
 
 >  The source code is currently commented only in Portuguese.
 
@@ -263,9 +263,9 @@ In order to compile you will need:
 
 ### Database redirection
 
-You can redirect where Ninty searches for predefined thumbnails by creating a new file named ``redirect.cfg`` in the same directory as the layncher with the following content:
+You can redirect where Ninty searches for predefined thumbnails by creating a new file named ``NETWORK.cfg`` in the same directory as the layncher with the following content:
 ```ini
 [REDIRECT]
 appdb = "X"
 ```
-> **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/ninstar/Ninty-Launcher/raw/master/Assets/Network/appdb/0.ini).
+> **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/ninstar/NL-TitleDB/blob/main/database.ini).
