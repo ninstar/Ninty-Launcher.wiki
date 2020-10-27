@@ -116,6 +116,9 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 • **Rich presence não está funcionando com alguns jogos.**
 > Se o jogo que você iniciou tiver seu próprio rich presence, ele sempre substituirá o padrão. Para atalhos, o Ninty não mudará o status.
 
+• **Atualizei o Ninty, mas o launcher está fechando / travando quando tento iniciá-lo.**
+> Feche o Ninty Launcher, abra seu explorador de arquivos, na barra de endereço digite: ``%localappdata%\Ninty_Launcher``, vá para esse diretório e exclua todos os arquivos existentes com exceção da pasta ``collection``, então abra o Ninty novamente.
+
 ## Guia de Customização
 
 ## Primeiros passos
