@@ -29,7 +29,7 @@
 |**Cancel**								|Backspace 			|B
 |**Open search bar**					|Spacebar 			|*n/a*
 
-### Importing icons/thumbnails from the internet
+### 🌐 Importing icons/thumbnails from the internet
 
 When installing an application/game, if an thumbnail is not found automatically the second window will ask for one, you can import it directly from the internet:
 
