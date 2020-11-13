@@ -29,7 +29,7 @@
 |**Cancelar**								|Backspace 			|B
 |**Abrir barra de pesquisa**				|Spacebar 			|*n/d*
 
-### Importando ícones/miniaturas da internet
+### 🌐 Importando ícones/miniaturas da internet
 
 Ao instalar um aplicativo/jogo, se uma miniatura não for encontrada automaticamente a segunda janela vai solicitar por uma, você pode importa-la diretamente da internet:
 When installing an application/game, if an thumbnail is not found automatically the second window will ask for one, you can import it directly from the internet:
