@@ -14,7 +14,7 @@
 
 # Guia do Usuário
 
-*Esta sessão foi feita para ser consultada por qualquer usuário.*
+*Esta seção foi feita para ser consultada por qualquer usuário.*
 
 ## Básico
 
