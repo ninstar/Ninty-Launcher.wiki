@@ -266,7 +266,7 @@ In order to compile you will need:
 
 ### Database redirection
 
-You can redirect where Ninty searches for predefined thumbnails by creating a new file named ``NETWORK.cfg`` in the same directory as the layncher with the following content:
+You can redirect where Ninty searches for predefined thumbnails by creating a new file named ``NETWORK.cfg`` in the same directory as the launcher with the following content:
 ```ini
 [REDIRECT]
 appdb = "X"
