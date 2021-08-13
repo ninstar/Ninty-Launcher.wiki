@@ -92,7 +92,7 @@ The following steps can avoid/solve common problems regarding the overall functi
 
 + Avoid storing the launcher and its files in directories with special characters in their names (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble when starting the application, try moving it to the main drive, usually ``C\``. You can also try this for your applications and games installed in your library.
 
-+ If the launcher seems to go into infinite loads or is unable to connnect to the internet, it is likely that your system may be preventing the launcher from using certain features over the network, check your antivirus and firewall settings.
++ If the launcher seems to be stuck loading for too long or is unable to connnect to the internet, it is likely that your system may be preventing the launcher from using certain features over the network, check your antivirus and firewall settings.
 
 ### Specific solutions
 
