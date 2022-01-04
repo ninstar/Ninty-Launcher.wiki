@@ -98,8 +98,11 @@ Os seguintes passos podem evitar/resolver problemas comuns relacionados ao funci
 
 ### Soluções específicas
 
-• **A interface esta com bugs visuais para mim.**
+• **A interface está com bugs visuais para mim.**
 > Vá para o menu **configurações** ⚙ e mude para o modo de **renderização da interface**.
+
+• **Meu ponteiro do mouse não está funcionando corretamente, ele não consegue alcançar certas partes da interface.**
+> Se o problema estiver acontecendo no modo de janela, pressione **ALT + Enter** para alternar para o modo de tela cheia, depois vá para o menu **configurações** ⚙ e e mude para o modo de **renderização da interface** para uma opção diferente, volte para o modo de janela e veja se o ponteiro funciona corretamente.
 
 • **Não consigo iniciar nada, mas nenhuma mensagem de erro aparece.**
 > Primeiro, certifique-se de usar a versão mais recente. Se o Ninty estiver baixando algo (veja se há um ícone de conexão no canto superior esquerdo da interface), você precisa esperar que esta tarefa termine antes de iniciar qualquer coisa, mas se estiver demorando mais do que o normal, o launcher pode estar tendo problemas para baixar certos arquivos. isso pode ser devido a algo imposto pelo seu antivírus ou firewall. Veja a seção [Soluções gerais](#soluções-gerais).
