@@ -99,6 +99,9 @@ The following steps can avoid/solve common problems regarding the overall functi
 • **The interface is visually glitchy for me.**
 > Go into the **settings** ⚙ menu, then switch the **interface rendering** mode.
 
+• **My cursor isn't working properly.**
+> First, if the problem is happening while in windowed mode, press **ALT + Enter** to switch to fullscreen mode. After that go to the launcher settings and change the ``rendering mode`` to `modern`` or ``compatible``, switch back to windowed mode and see if the cursor works correctly.
+
 • **I can't launch anything, but no error message appears.**
 > First, make sure to be using the latest version. If Ninty is downloading something (see if there is a connection icon in the upper-left corner of the interface), you need to wait for this task to finish before starting anything, but if it is taking longer than usual, the launcher may be having trouble to download certain files. this may be due to some imposed by your antivirus or firewall. See the [General solutions](#general-solutions) section.
 
@@ -115,7 +118,7 @@ The following steps can avoid/solve common problems regarding the overall functi
 > If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not change the status.
 
 • **I updated Ninty, but the launcher is crashing when I try to start it.**
-> Close the launcher, open you file explorer, in the address bar type: ``%localappdata%\Ninty_Launcher``, go to this directory and delete all existing files except the ``collection`` folder, then open Ninty again. 
+> Close the launcher, open you file explorer, in the address bar type: ``%localappdata%\Ninty_Launcher``, go to this directory and delete all existing files except the ``collection`` folder, then open Ninty again.
 
 ## Customization Guide
 
