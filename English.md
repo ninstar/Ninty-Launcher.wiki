@@ -1,4 +1,4 @@
-<img alt="Card" src="https://i.imgur.com/wgyP7R3.png" width="100%">
+<img alt="Banner" src="https://i.imgur.com/xByluuP.png" width="100%">
 
 **Ninty Launcher • Manual**
 
