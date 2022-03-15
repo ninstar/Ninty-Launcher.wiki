@@ -118,7 +118,7 @@ The following steps can avoid/solve common problems regarding the overall functi
 > If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not change the status.
 
 • **I updated Ninty, but the launcher is crashing when I try to start it.**
-> Close the launcher, open you file explorer, in the address bar type: ``%localappdata%\Ninty_Launcher``, go to this directory and delete all existing files except the ``collection`` folder, then open Ninty again.
+> Close the launcher, open your file explorer, in the address bar type: ``%localappdata%\Ninty_Launcher``, go to this directory and delete all existing files except the ``collection`` folder, then open Ninty again.
 
 ## Customization Guide
 
