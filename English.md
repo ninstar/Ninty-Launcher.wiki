@@ -230,7 +230,7 @@ cursor_saturationB = "255"
 **cursor_hue** = ...  
 |State|Result
 |-|-
-|``1`` ~ ``255``|Sets the base hue of the interface (huecolor) and/or cursor (cursor_hue). See the image bellow:
+|``1`` ~ ``255``|Sets the base hue of the interface (huecolor) and/or cursor (cursor_hue). See the image below:
 
 ![HUE Example](https://i.imgur.com/jJDaC6l.png)
 
@@ -240,13 +240,13 @@ cursor_saturationB = "255"
  **cursor_saturation_A/B** =...
  |State|Result
 |-|-
-|``0`` ~ ``255``|The **luminosity** and **saturation** components of the cursor's **hue** (*HLS*).
+|``0`` ~ ``255``|The **luminosity** and **saturation** components of the cursor's **hue** (*HSL*).
 
-You can use this [HLS picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations to accurately convert the HSL values to be compatible with your theme:
+You can use this [HSL picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations to accurately convert the HSL values to be compatible with your theme:
 
 ``H × (256 ÷ 360)`` | *Converts 360º hue to 256 units.*  
-``L × (256 ÷ 100)`` | *Converts luminosity percentage to 256 units.*  
 ``S × (256 ÷ 100)`` | *Converts saturation percentage to 256 units.*
+``L × (256 ÷ 100)`` | *Converts luminosity percentage to 256 units.*  
 
 > **A** and **B** are used to animate the color, if you set both to the same value the color will be static.
 
