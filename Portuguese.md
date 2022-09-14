@@ -246,9 +246,9 @@ cursor_saturationB = "255"
 
 Você pode usar este [seletor HSL](https://hslpicker.com/) para obter os componentes que deseja, você pode realizar os seguintes cálculos para converter com precisão os valores HSL para que sejam compatíveis com o seu tema:
 
-``**H** × (256 ÷ 360)`` | *Converte matiz de 360º em 256 unidades.*  
-``**S** × (256 ÷ 100)`` | *Converte a porcentagem de saturação  em 256 unidades.*
-``**L** × (256 ÷ 100)`` | *Converte a porcentagem de luminosidade em 256 unidades.*   
+``H × (256 ÷ 360)`` | *Converte matiz de 360º em 256 unidades.*  
+``S × (256 ÷ 100)`` | *Converte a porcentagem de saturação  em 256 unidades.*   
+``L × (256 ÷ 100)`` | *Converte a porcentagem de luminosidade em 256 unidades.*   
 
 > **A** e **B** são usados para animar a cor, se você definir ambos com o mesmo valor a cor será estática.
 
