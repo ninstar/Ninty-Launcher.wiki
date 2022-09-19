@@ -37,9 +37,9 @@ When installing an application/game, if an thumbnail is not found automatically 
 2. Copy its URL.
 3. Paste it in the **name** bar, then select **open**.
 
-### Changing a title
+### Changing the display title of a game
 
-Put the selector over the application or game you want to modify, then click on the title above its thumbnail.
+Select the application or game you want to change its title, then click on the text above its icon.
 
 > **Note:** Titles can only be 32 characters long.
 
