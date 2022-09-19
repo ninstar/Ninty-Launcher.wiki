@@ -29,15 +29,15 @@
 |**Cancel**								|Backspace 			|B
 |**Open search bar**					|Spacebar 			|*n/a*
 
-### 🌐 Importing icons/thumbnails from the internet
+### Importing icons from the internet
 
-When installing an application/game, if an thumbnail is not found automatically the second window will ask for one, you can import it directly from the internet:
+When installing an application or game and an icon is not found automatically, the second window will ask you to provide one, you can import it directly from the internet:
 
 1. Search for the icon you want (must be in ``.png``, ``.jpg`` or ``.gif``)
 2. Copy its URL.
 3. Paste it in the **name** bar, then select **open**.
 
-### Changing display title
+### Changing display title of a entry in the library
 
 Select the application or game you want to change the title, then click on the text above its icon.
 
