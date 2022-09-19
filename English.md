@@ -62,25 +62,25 @@ With the interface locked, the following options will be restricted from being m
 
 > **Note:** You can unlock the interface at any time by following the same initial procedure.
 
-### Backuping your data
+### Saving your data
 
-Each user on your computer has its own profile on Ninty, if you plan to change accounts you can easily back up all your data to be restored later:
+Each user on your computer have its own profile on Ninty, if you plan to change accounts you can easily back up all your data to be restored later:
 
 1. Open the launcher **settings** ⚙.
 2. Select **profile folder** 📁.
-3. A directory will be opened in your file explorer, here you can copy all your files to a safe place or pack them into a ``.zip`` file.
+3. It will open a directory in your file explorer, here you can copy all your files to a safe place.
 
-> **Note:** This will not back up the executables of your applications/games, only the library preferences, time records and personal settings.
+> **Note:** This will not save the executables of your applications/games, only your library entries, recorded time and personal settings.
 
 ### Eletronic Guide
 
 **Ninny** <img alt="coursebot" src="https://i.imgur.com/jLoh5vj.png" width="24"> is the official assistant of Ninty Launcher and your electronic guide:
 
-- When starting the launcher for the first time, she will give you an overview of the main interface and explain what each option in the launcher settings menu does.
+- When starting the launcher for the first time, she will give you an overview of the main interface and explain what each option in the launcher settings does.
 
-- If allowed, she will notify you of new updates for the launcher.
+- If allowed, she will notify you about new updates.
 
-> **Tip:** You can access the guide at any time in the launcher **settings** ⚙.
+> You can access the guide at any time in the launcher **settings** ⚙.
 
 ##  Troubleshooting
 
@@ -133,11 +133,11 @@ Here are some recommendations that you should take into account:
 	- I recommend using [Audacity](https://www.audacityteam.org/) to export in this format.
 	- The file name must be the same as the image file for your wallpaper in order to work, so if your wallpaper is named ``mytheme.png``, the song file should be named ``mytheme.ogg``.
 3. Ninty uses **strip-based animations**, so for all animations, each frame is next to each other in a single file.
-4. **Don't make animations too long**, keep in mind that all frames are loaded into memory at once, so very long animations can have a high impact in the performance.
+4. **Don't make animations too long**, keep in mind that all frames are loaded into memory all at once, so very long animations can have a high performance impact.
 
 ## Reference
 
-Here is a list of the content of the configuration file and how to use its parameters. The file name must be the same as the image file for your wallpaper in order to work, so if your wallpaper is named ``mytheme.png``, the configuration file should be named ``mytheme.ini``.
+Here is a list of the content of the configuration file and how to use its parameters. The file name must be the same as the image file of your wallpaper, so if your wallpaper is named ``mytheme.png``, the configuration file should be named ``mytheme.ini``.
 
 • **Configuration file** (With default values)
 ```ini
