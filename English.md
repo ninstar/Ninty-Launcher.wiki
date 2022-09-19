@@ -37,9 +37,9 @@ When installing an application/game, if an thumbnail is not found automatically 
 2. Copy its URL.
 3. Paste it in the **name** bar, then select **open**.
 
-### Changing the display title of a game
+### Changing display title
 
-Select the application or game you want to change its title, then click on the text above its icon.
+Select the application or game you want to change the title, then click on the text above its icon.
 
 > **Note:** Titles can only be 32 characters long.
 
@@ -54,11 +54,11 @@ You can switch between 12 hour clock (AM/PM) and 24 hour clock **by clicking on 
 ### Locking the interface
 
 If you hover the cursor over the **clock** 🕓 icon in the upper-left corner of the interface, a **lock** 🔓 icon will appear, by **clicking on it 3 times** the icon will turn pink and the interface will be locked. 
-With the interface locked, the following options will be restricted to any modifications:
-- Applications / games on the library.
-- Current wallpaper.
-- Launcher settings.
-- Clock type.
+With the interface locked, the following options will be restricted from being modified:
+- Applications / games in the library
+- Current wallpaper
+- Launcher settings
+- Clock type
 
 > **Note:** You can unlock the interface at any time by following the same initial procedure.
 
