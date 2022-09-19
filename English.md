@@ -14,7 +14,7 @@
 
 # User Guide
 
-*This section is made to be consulted by any user.*
+*This section is meant to be consulted by any user.*
 
 ## Basics
 
@@ -252,7 +252,7 @@ You can use this [HSL picker](https://hslpicker.com/) to get the components you 
 
 # Developer Guide
 
-*This section is made specifically for developers and people who are interested in modifying the application.*
+*This section is meant specifically for developers or those interested in modifying the application.*
 
 ## Compiling
 
