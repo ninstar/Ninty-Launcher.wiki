@@ -31,7 +31,7 @@
 
 - When starting the launcher for the first time, she will give you an overview of the main interface and teach you what each option in the launcher settings does.
 
-> If you want to skip the introduction, just close and open the Launcher.
+> If you want to skip the introduction, just close the launcher and open it again.
 
 - If allowed, she will notify you about updates.
 
@@ -104,7 +104,8 @@ If you are planning to switch accounts or devices, you can easily save your data
 	- Personal settings
 
 - What will **NOT** be saved:
-	- The files that your library entries uses to launch. This being  your applicatiions and games files.
+	- The files that your library entries uses to launch.
+		- These being  your applicatiions and games files.
 
 ##  Troubleshooting
 
@@ -278,8 +279,8 @@ The luminosity and saturation components of the cursor.
 
 You can use this [HSL picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations make the HSL values compatible with your theme:
 
-``H × (256 ÷ 360)`` - Converts 360º hue (H) to 256 units.   
-``X × (256 ÷ 100)`` - Converts saturation or luminosity (X) percentage to 256 units.
+``X × (256 ÷ 360)`` - Converts 360º HUE (X) to 256 units.   
+``Y × (256 ÷ 100)`` - Converts saturation or luminosity (Y) percentage to 256 units.
 
 **A** and **B** are used to animate the color saturation or luminosity, set both to the same value if you don't want them to be animted.
 
