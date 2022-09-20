@@ -156,7 +156,7 @@ There are plenty of sample themes included with Ninty that you can use to create
 1. Although there is no specific size, it is recommended to use a **16:9 aspect ratio** (such as ``1280x720``) for your wallpapers.
 2. **The song file should be in .ogg Vorbis**, this the only 
 format that will work with the launcher.
-	- The file name must be the same as the image file for your wallpaper, so if your wallpaper is named **mytheme.png**, the song file will be named **mytheme.ogg**.
+	- The file name must be the same as the image file for your wallpaper, so if your wallpaper is named **mytheme.png**, the song file should be named **mytheme.ogg**.
 3. **Animated icons and wallpapers are loaded as an animation strip**, so for all animations, each frame is next to each other in a single file.
 4. **Don't make animations last too long**, keep in mind that all frames are loaded into memory all at once, so very long animations can have a high performance impact.
 
@@ -164,7 +164,7 @@ format that will work with the launcher.
 
 ### .ini
 
-The configuration file must named after image file of your wallpaper, so if your wallpaper is named **mytheme.png**, the configuration file will be named **mytheme.ini**.
+The configuration file must named after the image file of your wallpaper, so if your wallpaper is named **mytheme.png**, the configuration file should be named **mytheme.ini**.
 
 ```ini
 [NINTY_WALLPAPER]
