@@ -1,22 +1,39 @@
 <img alt="Banner" src="https://i.imgur.com/xByluuP.png" width="100%">
 
-**Ninty Launcher • Manual**
+- [Instructions](#user-guide)
+	- [Basics](#basics)
+		- [Assistant](#assistant)
+		- [Navigation](#navigation)
+		- [Importing icons from the internet](#importing-icons-from-the-internet)
+		- [Changing the display title of an entry](#changing-the-display-title-of-an-entry)
+		- [Removing custom wallpaper](#removing-custom-wallpaper)
+		- [Changing clock system](#changing-clock-system)
+		- [Locking the interface](#locking-the-interface)
+		- [Backing up your data](#backing-up-your-data)
+	- [Troubleshooting](#troubleshooting)
+		- [General solutions](#general-solutions)
+		- [Specific solutions](#specific-solutions)
+- [Advanced theming](#advanced-theming)
+	- [Getting started](#getting-started)
+		- [Recommendations](#recommendations)
+	- [Configuration Reference](#configuration-reference)
+		- [.ini](#ini)
+			- [Parameters](#parameters)
+- [Database redirection](#database-redirection)
 
-1. [User Guide](#user-guide)  
-1.1 [Basics](#basics)  
-1.2 [Troubleshooting](#troubleshooting)  
-2. [Customization Guide](#customization-guide)  
-2.1 [First Steps](#first-steps)  
-2.2 [Reference](#reference)  
-3. [Developer Guide](#developer-guide)  
-3.1 [Compiling](#compiling)  
-3.2 [Overrides](#overrides)  
-
-# User Guide
-
-*This section is meant to be consulted by any user.*
+# Instructions
 
 ## Basics
+
+### Assistant
+
+**Ninny** <img alt="coursebot" src="https://i.imgur.com/jLoh5vj.png" width="24"> is the official assistant of Ninty Launcher:
+
+- When starting the launcher for the first time, she will give you an overview of the main interface and teach you what each option in the launcher settings does.
+
+> If you want to skip the introduction, just close and open the Launcher.
+
+- If allowed, she will notify you about updates.
 
 ### Navigation
 
@@ -24,63 +41,70 @@
 |-|-|-
 |**Browse through the library**			|◁, ▷ *or* A, D	|◁, ▷ *or* L, R
 |**Jump to the start / end of the library**|△, ▽ *or* W, S	|△, ▽
-|**Move application / game**			|Shift 				|X, Y *or* Select
+|**Move an entry in the library**			|Shift 				|X, Y *or* Select
 |**Confirm**							|Enter				|A *or* Start
 |**Cancel**								|Backspace 			|B
 |**Open search bar**					|Spacebar 			|*n/a*
 
 ### Importing icons from the internet
 
-When installing an application or game and an icon is not found automatically, the second window will ask you to provide one, you can import it directly from the internet:
+When adding an application or game and an icon is not found automatically, the second window will ask you to provide one, you can import it directly from the internet:
 
-1. Search for the icon you want (must be in ``.png``, ``.jpg`` or ``.gif``)
+1. Search for the icon you want (must be in **.png**, **.jpg** or **.gif**)
 2. Copy its URL.
 3. Paste it in the **name** bar, then select **open**.
 
-### Changing display title of an entry in the library
+### Changing the display title of an entry
 
-Select the application or game you want to change the title, then click on the text above its icon.
+1. Select the application or game you want to change the title
+2. Click on the text showing its current title right above its icon.
 
-> **Note:** Titles can only be 32 characters long.
+> Titles can only be 32 characters long.
 
-### Removing wallpaper
+### Removing custom wallpaper
 
-Select the option to add a new wallpaper, then in the window that appears select **cancel**, the previous wallpaper will be removed from the launcher.
+1. Open the window to import a new wallpaper as you would normally do.
+2. When the window is visible, select **cancel**.
 
-### Switching between 12h ~ 24h clock
+The previous wallpaper will be removed from the launcher.
 
-You can switch between 12 hour clock (AM/PM) and 24 hour clock **by clicking on the text displaying your current time** in the upper-left corner of the interface.
+### Changing clock system
+
+Click on the text displaying your current time to toggle between 24-Hour or 12-Hour (AM/PM).
 
 ### Locking the interface
 
-If you hover the cursor over the **clock** 🕓 icon in the upper-left corner of the interface, a **lock** 🔓 icon will appear, by **clicking on it 3 times** the icon will turn pink and the interface will be locked. 
-With the interface locked, the following options will be restricted from being modified:
-- Applications / games in the library
-- Current wallpaper
+To lock or unlock the interface:
+
+1. Hover your cursor over the clock icon in the upper-left corner.
+2. Click 3 times on the icon to toggle the interface locking.
+
+With the interface locked, the following options will be restricted from modifications:
+
+- Entries in the library
+- Wallpaper
 - Launcher settings
-- Clock type
+- Clock system
 
-> **Note:** You can unlock the interface at any time by following the same initial procedure.
+### Backing up your data
 
-### Saving your data
+Each user on your computer have their own profile when using the launcher.
 
-Each user on your computer have its own profile on Ninty, if you plan to change accounts you can easily back up all your data to be restored later:
+If you are planning to switch accounts or devices, you can easily save your data to be restored later:
 
-1. Open the launcher **settings** ⚙.
-2. Select **profile folder** 📁.
+1. Open the **launcher settings** (the gear icon in the bottom center).
+2. Select **profile folder**.
 3. It will open a directory in your file explorer, here you can copy all your files to a safe place.
 
-> **Note:** This will not save the executables of your applications/games, only your library entries, recorded time and personal settings.
+- What will be saved:
+	- Library entries
+	- Icons
+	- Recorded time
+	- Custom wallpapers
+	- Personal settings
 
-### Eletronic Guide
-
-**Ninny** <img alt="coursebot" src="https://i.imgur.com/jLoh5vj.png" width="24"> is the official assistant of Ninty Launcher and your electronic guide:
-
-- When starting the launcher for the first time, she will give you an overview of the main interface and explain what each option in the launcher settings does.
-
-- If allowed, she will notify you about new updates.
-
-> You can access the guide at any time in the launcher **settings** ⚙.
+- What will **NOT** be saved:
+	- The files that your library entries uses to launch. This being  your applicatiions and games files.
 
 ##  Troubleshooting
 
@@ -97,181 +121,177 @@ The following steps can avoid/solve common problems regarding the overall functi
 ### Specific solutions
 
 • **The interface is visually glitchy for me.**
-> Go into the **settings** ⚙ menu, then switch the **interface rendering** mode.
+> Go to the **launcher settings** and then toggle the **interface rendering** mode.
 
 • **My cursor isn't working properly, it can't reach certains parts of the interface.**
-> If the problem is happening while in windowed mode, press **ALT + Enter** to switch to fullscreen mode, after that go to **settings** ⚙ menu and switch the **interface rendering** mode to a different one, switch back to windowed mode and see if the cursor works correctly.
+> If the problem is happening while in windowed mode, press **ALT + Enter** to switch to fullscreen mode, then go to the **launcher settings** and toggle the **interface rendering** mode, switch back to windowed mode and see if the cursor works correctly.
 
 • **I can't launch anything, but no error message appears.**
-> First, make sure to be using the latest version. If Ninty is downloading something (see if there is a connection icon in the upper-left corner of the interface), you need to wait for this task to finish before starting anything, but if it is taking longer than usual, the launcher may be having trouble to download certain files. this may be due to some imposed by your antivirus or firewall. See the [General solutions](#general-solutions) section.
+> First, make sure that you are using the latest version. If Ninty is downloading something (see if there is a connection icon in the upper-left corner of the interface) you will need to wait for this task to finish before launching anything. If it is taking longer than usual, the launcher may be having trouble to download certain files. this may be due to some restriction imposed by your firewall, see the [General solutions](#general-solutions) section.
 
 • **When I try to start a game, it softlocks the launcher.**
-> Try to reinstall the game in the library as a shortcut.
+> Try to radd the game to your library as a shortcut.
 
 • **When I start a game, the time is not recorded and the launcher is not minimized.**
-> This feature works only with games that have only a single window instance running, for instance, if you are trying to run a game that has its own launcher, sometimes it will not work. Reinstall it in your library as a shortcut instead.
+> This feature works only with applications and games that only have a single window instance running. If you are trying to launch a game that already has its own launcher it will may not work, try to add it to your library as a shortcut instead.
 
 • **Forwarder embeds are not working.**
-> If the application you are using as a forwarder needs a special parameter to execute embeded files, it will not work with Ninty. But if the application does not need a special parameter, the problem may be related to permissions, See the [General solutions](#general-solutions) section.
+> If the application you are using as a forwarder needs a special parameter to execute embeded files, it will not work with Ninty automatically, you will need to set your own .bat file with the necessary parameters. If that isn't the case, the problem may be related to permissions, see the [General solutions](#general-solutions) section.
 
 • **Rich presence is not working with some games.**
-> If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not change the status.
+> If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not set a Rich Presence status.
 
 • **I updated Ninty, but the launcher is crashing when I try to start it.**
-> Close the launcher, open your file explorer, in the address bar type: ``%localappdata%\Ninty_Launcher``, go to this directory and delete all existing files except the ``collection`` folder, then open Ninty again.
+> Close the launcher, open your file explorer, in the address bar type ``%localappdata%\Ninty_Launcher`` and then presse enter, delete all existing files except for the ``collection`` folder, then open Ninty again.
 
-## Customization Guide
+# Advanced theming
 
-## First Steps
+## Getting started
 
 There are plenty of sample themes included with Ninty that you can use to create your custom wallpapers.
 
-Here are some recommendations that you should take into account:
+### Recommendations
 
-1. Although there is no specific size, it is recommended to use a **16:9 aspect ratio** (such as ``1280x720px``) for your wallpapers.
-2. **The song file should be in** ``.ogg`` (*Vorbis*)
-	- I recommend using [Audacity](https://www.audacityteam.org/) to export in this format.
-	- The file name must be the same as the image file for your wallpaper in order to work, so if your wallpaper is named ``mytheme.png``, the song file should be named ``mytheme.ogg``.
-3. Ninty uses **strip-based animations**, so for all animations, each frame is next to each other in a single file.
-4. **Don't make animations too long**, keep in mind that all frames are loaded into memory all at once, so very long animations can have a high performance impact.
+1. Although there is no specific size, it is recommended to use a **16:9 aspect ratio** (such as ``1280x720``) for your wallpapers.
+2. **The song file should be in .ogg Vorbis**, this the only 
+format that will work with the launcher.
+	- The file name must be the same as the image file for your wallpaper, so if your wallpaper is named **mytheme.png**, the song file will be named **mytheme.ogg**.
+3. **Animated icons and wallpapers are loaded as an animation strip**, so for all animations, each frame is next to each other in a single file.
+4. **Don't make animations last too long**, keep in mind that all frames are loaded into memory all at once, so very long animations can have a high performance impact.
 
-## Reference
+## Configuration reference
 
-Here is a list of the content of the configuration file and how to use its parameters. The file name must be the same as the image file of your wallpaper, so if your wallpaper is named ``mytheme.png``, the configuration file should be named ``mytheme.ini``.
+### .ini
 
-• **Configuration file** (With default values)
+The configuration file must named after image file of your wallpaper, so if your wallpaper is named **mytheme.png**, the configuration file will be named **mytheme.ini**.
+
 ```ini
 [NINTY_WALLPAPER]
+
+; Properties
 theme = "1"
 opaquebuttons = "1"
 tiled = "0"
 stretched = "0"
 smooth = "1"
 
+; Position
 horizontal_offset = "0"
 vertical_offset = "0"
+horizontal_scrolling = "0.00"
+vertical_scrolling = "0.00"
 
-horizontal_scrolling = "0"
-vertical_scrolling = "0"
-
+; Frames & Animation
 animframes = "1"
 animspeed = "0"
 
+; Color HUE
 huecolor = "0"
 cursor_hue = "0"
 
+; Keyframe A
 cursor_luminosityA = "255"
 cursor_saturationA = "255"
 
+; Keyframe B
 cursor_luminosityB = "64"
 cursor_saturationB = "255"
 ```
 
-• **Parameters description**
+#### Parameters
 
-**theme** = ...
-|State|Result
-|-|-|
-|``0``|Sets the interface to **light** theme.
-|``1``|Sets the interface to **dark** theme.
+- **theme**
 
-**opaquebuttons** = ...
-|State|Result
-|-|-|
-|``0``|Makes all icons **translucent**.
-|``1``|Makes all icons **opaque**.
+Sets the base theme of the interface elements. ``0`` is light while ``1`` is dark.
 
-**tiled** = ...
-|State|Result
-|-|-|
-|``0``|The wallpaper is displayed in a single spot.
-|``1``|The wallpaper is displayed in tiles (horizontally and vertically).
+---
 
-**stretched** = ...
-|State|Result
-|-|-|
-|``0``|The wallpaper is kept in the original proportion.
-|``1``|Stretches the wallpaper to the size of the window.
-> If used, it override the **tiled** parameter.
+- **opaquebuttons**
 
-**smooth** = ...
-|State|Result
-|-|-|
-|``0``|No anti-aliasing.
-|``1``|Automatic anti-aliasing, the wallpaper will appear smoother when resized.
+The opacity preset of the buttons. Setting to ``0`` makes the buttons translucent while setting to ``1`` makes them opaque.
+
+---
+
+- **tiled**
+
+Determines whether the wallpaper should be repeated horizontally and vertically.
+
+---
+
+- **stretched**
+
+Stretches the wallpaper to the size of the window.
+
+> If enabled it overrides the **tiled** parameter.
+
+---
+
+- **smooth**
+
+Makes the wallpaper smoother when resized.
+
 > Ninty will automatically determine the level of anti-aliasing based on your screen resolution.
 
-**horizontal_offset** = ...  
-**vertical_offset** = ...
-|State|Result
-|-|-|
-|``Any value``|Initial position of the wallpaper relative to the window (in pixels).
-> You can use negative values as well.
+---
 
+- **horizontal_offset**  
+- **vertical_offset**
 
-**horizontal_scroll** = ...  
-**vertical_scroll** = ...
-|State|Result
-|-|-|
-|``Any value``|Scrolling speed of the wallpaper (in pixels).
-> Negative values will make it scroll to the opposite direction. You can also use decimals.
+Initial position of the wallpaper relative to the top-left corner of the window (in pixels). Negative values are allowed.
 
-**animframes** = ...  
-|State|Result
-|-|-
-|``Any value``|The amount of frames to animate.
+---
 
-**animspeed** = ...  
-|State|Result
-|-|-
-|``Any value``|How long take for the animation to advance one frame (in frames).
+- **horizontal_scroll**  
+- **vertical_scroll**
 
-**huecolor** = ...  
-**cursor_hue** = ...  
-|State|Result
-|-|-
-|``1`` ~ ``255``|Sets the base hue of the interface (huecolor) and/or cursor (cursor_hue). See the image below:
+Scrolling speed of the wallpaper in pixels. Negative values will make it scroll to the opposite direction, you can also use decimals.
 
-![HUE Example](https://i.imgur.com/jJDaC6l.png)
+---
 
-> If set to ``0``, it will use Ninty's default color.
+- **animframes**
 
- **cursor_luminosity_A/B** = ...  
- **cursor_saturation_A/B** =...
- |State|Result
-|-|-
-|``0`` ~ ``255``|The **luminosity** and **saturation** components of the cursor's **hue** (*HSL*).
+The total amount of frames to animate.
 
-You can use this [HSL picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations to accurately convert the HSL values to be compatible with your theme:
+- **animspeed**
 
-``H × (256 ÷ 360)`` | *Converts 360º hue to 256 units.*  
-``S × (256 ÷ 100)`` | *Converts saturation percentage to 256 units.*  
-``L × (256 ÷ 100)`` | *Converts luminosity percentage to 256 units.*  
+The time interval (in frames) in which the animation advance one frame.
 
-> **A** and **B** are used to animate the color, if you set both to the same value the color will be static.
+Since the launcher runs at 60 frames per second, Setting to ``60`` will advance 1 frame every second, ``120`` to advance 1 frame every 2 seconds or ``30`` to advance 2 frames every second.
 
-# Developer Guide
+---
 
-*This section is meant specifically for developers or those interested in modifying the application.*
+- **huecolor**
+- **cursor_hue**
+  
+The base HUE of the interface (huecolor) and cursor (cursor_hue). See the image below:
 
-## Compiling
+> ![HUE Example](https://i.imgur.com/jJDaC6l.png)
 
-In order to compile you will need:
+> If set to ``0``, Ninty will use its default color.
 
-- *GameMaker Studio 2 - Runtime v23.1.1.212*.
-	1. Download the repository.
-	2. Open ``/Project/Ninty_Launcher.yyp`` as a project.
-	3. Go into **Build** > **Create Executable**.
+---
 
->  The source code is currently commented only in Portuguese.
+- **cursor_luminosity_A**-**B**  
+- **cursor_saturation_A**-**B**
 
-## Overrides
+The luminosity and saturation components of the cursor.
 
-### Database redirection
+You can use this [HSL picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations make the HSL values compatible with your theme:
 
-You can redirect where Ninty searches for predefined thumbnails by creating a new file named ``NETWORK.cfg`` in the same directory as the launcher with the following content:
+``H × (256 ÷ 360)`` - Converts 360º hue (H) to 256 units.   
+``X × (256 ÷ 100)`` - Converts saturation or luminosity (X) percentage to 256 units.
+
+**A** and **B** are used to animate the color saturation or luminosity, set both to the same value if you don't want them to be animted.
+
+---
+
+# Database redirection
+
+You can redirect where Ninty looks for icons by creating a file named **NETWORK.cfg** in the same directory as the launcher executable with the following content:
+
 ```ini
 [REDIRECT]
-appdb = "X"
+appdb = "url"
 ```
-> **X** is where the URL of your database file goes. You can find the default one [here](https://github.com/ninstar/NL-TitleDB/blob/main/database.ini).
+
+> **url** is where the URL of your database file goes. You can use the [default database file](https://raw.githubusercontent.com/ninstar/Ninty-Launcher-DB/main/database.ini) as a template.
