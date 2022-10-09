@@ -27,7 +27,7 @@
 
 ### Assistant
 
-**Ninny** <img alt="coursebot" src="https://i.imgur.com/jLoh5vj.png" width="24"> is the official assistant of Ninty Launcher:
+**Ninny** <img alt="Ninny" src="https://i.imgur.com/jLoh5vj.png" width="24"> is the official assistant of Ninty Launcher:
 
 - When starting the launcher for the first time, she will give you an overview of the main interface and teach you what each option in the launcher settings does.
 
@@ -63,14 +63,14 @@ When adding an application or game and an icon is not found automatically, the s
 
 ### Removing custom wallpaper
 
-1. Open the window to import a new wallpaper as you would normally do.
+1. Open the window to import a new wallpaper.
 2. When the window is visible, select **cancel**.
 
-The previous wallpaper will be removed from the launcher.
+The current wallpaper will be removed from the launcher.
 
 ### Changing clock system
 
-Click on the text displaying your current time to toggle between 24-Hour or 12-Hour (AM/PM).
+Click on the text displaying your current time to toggle between 24-Hour and 12-Hour (AM/PM).
 
 ### Locking the interface
 
@@ -88,9 +88,9 @@ With the interface locked, the following options will be restricted from modific
 
 ### Backing up your data
 
-Each user on your computer have their own profile when using the launcher.
+Each user on your computer has its own profile when using the launcher.
 
-If you are planning to switch accounts or devices, you can easily save your data to be restored later:
+If you are planning on switching accounts or devices, you can easily save your data to be restored later:
 
 1. Open the **launcher settings** (the gear icon in the bottom center).
 2. Select **profile folder**.
@@ -105,7 +105,7 @@ If you are planning to switch accounts or devices, you can easily save your data
 
 - What will **NOT** be saved:
 	- The files that your library entries uses to launch.
-		- These being  your applicatiions and games files.
+		- These being your applications and games files.
 
 ##  Troubleshooting
 
@@ -117,33 +117,33 @@ The following steps can avoid/solve common problems regarding the overall functi
 
 + Avoid storing the launcher and its files in directories with special characters in their names (E.g.: ``â,Ñ,ç,&.``). If you are still having trouble when starting the application, try moving it to the main drive, usually ``C\``. You can also try this for your applications and games installed in your library.
 
-+ If the launcher seems to be stuck loading for too long or is unable to connnect to the internet, it is likely that your system may be preventing the launcher from using certain features over the network, check your antivirus and firewall settings.
++ If the launcher seems to be stuck loading for too long or is unable to connect to the internet, it is likely that your system may be preventing the launcher from using certain features over the network, check your antivirus and firewall settings.
 
 ### Specific solutions
 
 • **The interface is visually glitchy for me.**
 > Go to the **launcher settings** and then toggle the **interface rendering** mode.
 
-• **My cursor isn't working properly, it can't reach certains parts of the interface.**
+• **My cursor isn't working properly, it can't reach certain parts of the interface.**
 > If the problem is happening while in windowed mode, press **ALT + Enter** to switch to fullscreen mode, then go to the **launcher settings** and toggle the **interface rendering** mode, switch back to windowed mode and see if the cursor works correctly.
 
 • **I can't launch anything, but no error message appears.**
 > First, make sure that you are using the latest version. If Ninty is downloading something (see if there is a connection icon in the upper-left corner of the interface) you will need to wait for this task to finish before launching anything. If it is taking longer than usual, the launcher may be having trouble to download certain files. this may be due to some restriction imposed by your firewall, see the [General solutions](#general-solutions) section.
 
-• **When I try to start a game, it softlocks the launcher.**
-> Try to radd the game to your library as a shortcut.
+• **When I try to start a game, it softlocks launcher.**
+> Try to re-add the game to your library as a shortcut.
 
 • **When I start a game, the time is not recorded and the launcher is not minimized.**
 > This feature works only with applications and games that only have a single window instance running. If you are trying to launch a game that already has its own launcher it will may not work, try to add it to your library as a shortcut instead.
 
 • **Forwarder embeds are not working.**
-> If the application you are using as a forwarder needs a special parameter to execute embeded files, it will not work with Ninty automatically, you will need to set your own .bat file with the necessary parameters. If that isn't the case, the problem may be related to permissions, see the [General solutions](#general-solutions) section.
+> If the application you are using as a forwarder needs a special parameter to execute embedded files, it will not work with Ninty automatically, you will need to set your own .bat file with the necessary parameters. If that isn't the case, the problem may be related to permissions, see the [General solutions](#general-solutions) section.
 
 • **Rich presence is not working with some games.**
 > If the game you launched has its own rich presence, it will always override the default one. For shortcuts, Ninty will not set a Rich Presence status.
 
 • **I updated Ninty, but the launcher is crashing when I try to start it.**
-> Close the launcher, open your file explorer, in the address bar type ``%localappdata%\Ninty_Launcher`` and then presse enter, delete all existing files except for the ``collection`` folder, then open Ninty again.
+> Close the launcher, open your file explorer, in the address bar type ``%localappdata%\Ninty_Launcher`` and then press enter, delete all existing files except for the ``collection`` folder, then open Ninty again.
 
 # Advanced theming
 
@@ -282,7 +282,7 @@ You can use this [HSL picker](https://hslpicker.com/) to get the components you 
 ``X × (256 ÷ 360)`` - Converts 360º HUE (X) to 256 units.   
 ``Y × (256 ÷ 100)`` - Converts saturation or luminosity (Y) percentage to 256 units.
 
-**A** and **B** are used to animate the color saturation or luminosity, set both to the same value if you don't want them to be animted.
+**A** and **B** are used to animate the color saturation or luminosity, set both to the same value if you don't want them to be animated.
 
 ---
 
