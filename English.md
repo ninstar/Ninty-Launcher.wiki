@@ -277,10 +277,10 @@ The base HUE of the interface (huecolor) and cursor (cursor_hue). See the image 
 
 The luminosity and saturation components of the cursor.
 
-You can use this [HSL picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations make the HSL values compatible with your theme:
+You can use this [HSL picker](https://hslpicker.com/) to get the components you want, you can perform the following calculations to make the HSL values compatible with your theme:
 
-``X × (256 ÷ 360)`` - Converts 360º HUE (X) to 256 units.   
-``Y × (256 ÷ 100)`` - Converts saturation or luminosity (Y) percentage to 256 units.
+``VALUE × (256 ÷ 360)`` - Converts 360º HUE (VALUE) to 256 units.   
+``VALUE × (256 ÷ 100)`` - Converts saturation or luminosity percentage (VALUE) to 256 units.
 
 **A** and **B** are used to animate the color saturation or luminosity, set both to the same value if you don't want them to be animated.
 
