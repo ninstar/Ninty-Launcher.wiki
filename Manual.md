@@ -1,28 +1,5 @@
 <img alt="wiki-banner" src="https://github.com/ninstar/Ninty-Launcher/assets/17078648/c19b67d0-1470-489e-a405-a6368594894d" width="100%">
 
-# Table of contents
-
-- [Instructions](#user-guide)
-	- [Basics](#basics)
-		- [Assistant](#assistant)
-		- [Navigation](#navigation)
-		- [Importing icons from the internet](#importing-icons-from-the-internet)
-		- [Changing the display title of an entry](#changing-the-display-title-of-an-entry)
-		- [Removing custom wallpaper](#removing-custom-wallpaper)
-		- [Changing clock system](#changing-clock-system)
-		- [Locking the interface](#locking-the-interface)
-		- [Backing up your data](#backing-up-your-data)
-	- [Troubleshooting](#troubleshooting)
-		- [General solutions](#general-solutions)
-		- [Specific solutions](#specific-solutions)
-- [Advanced theming](#advanced-theming)
-	- [Getting started](#getting-started)
-		- [Recommendations](#recommendations)
-	- [Configuration Reference](#configuration-reference)
-		- [.ini](#ini)
-			- [Parameters](#parameters)
-- [Database redirection](#database-redirection)
-
 # Instructions
 
 ## Basics
